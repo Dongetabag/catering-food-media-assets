@@ -1,0 +1,2500 @@
+{
+  "source": "https://www.freshfoodgeneration.com",
+  "fetchedAt": "2026-06-20T00:24:06.435Z",
+  "summary": {
+    "collections": 8,
+    "products": 75,
+    "productImages": 84,
+    "pageAssets": 130,
+    "totalBytes": 186941065
+  },
+  "collections": [
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/collections/BF1A9709.jpg?v=1675031574",
+      "path": "sources/freshfoodgeneration.com/collections/appetizers.jpg",
+      "bytes": 373041,
+      "contentType": "image/jpeg",
+      "collectionTitle": "Appetizers",
+      "collectionHandle": "appetizers",
+      "kind": "collection-cover"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/collections/0Z3A0728_aba20119-3591-42c0-b8a6-3450b6aa41c5.jpg?v=1777360157",
+      "path": "sources/freshfoodgeneration.com/collections/drinks-coffee-tea.jpg",
+      "bytes": 281343,
+      "contentType": "image/jpeg",
+      "collectionTitle": "Assorted Beverages, Coffee & Tea",
+      "collectionHandle": "drinks-coffee-tea",
+      "kind": "collection-cover"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/collections/Jerk_Chicken.jpg?v=1672763785",
+      "path": "sources/freshfoodgeneration.com/collections/boxedlunches.jpg",
+      "bytes": 891077,
+      "contentType": "image/jpeg",
+      "collectionTitle": "Boxed Lunches",
+      "collectionHandle": "boxedlunches",
+      "kind": "collection-cover"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/collections/0Z3A0728.jpg?v=1675261138",
+      "path": "sources/freshfoodgeneration.com/collections/desserts-snacks.jpg",
+      "bytes": 281343,
+      "contentType": "image/jpeg",
+      "collectionTitle": "Desserts & Snacks",
+      "collectionHandle": "desserts-snacks",
+      "kind": "collection-cover"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/collections/BF1A9704.jpg?v=1675260905",
+      "path": "sources/freshfoodgeneration.com/collections/catering-package-deals.jpg",
+      "bytes": 771652,
+      "contentType": "image/jpeg",
+      "collectionTitle": "Easy-to-Order Catering Packages",
+      "collectionHandle": "catering-package-deals",
+      "kind": "collection-cover"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/collections/Jerk_Chicken_-_Globe.jpg?v=1672763547",
+      "path": "sources/freshfoodgeneration.com/collections/frontpage.jpg",
+      "bytes": 139552,
+      "contentType": "image/jpeg",
+      "collectionTitle": "Family Style Catering Trays",
+      "collectionHandle": "frontpage",
+      "kind": "collection-cover"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/collections/IMG_0124.jpg?v=1678571265",
+      "path": "sources/freshfoodgeneration.com/collections/plates-cutlery-napkins.jpg",
+      "bytes": 705094,
+      "contentType": "image/jpeg",
+      "collectionTitle": "Plates, Cutlery, Napkins & More",
+      "collectionHandle": "plates-cutlery-napkins",
+      "kind": "collection-cover"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/collections/0Z3A0742.jpg?v=1674950269",
+      "path": "sources/freshfoodgeneration.com/collections/empanadas-and-wrap-platters.jpg",
+      "bytes": 403941,
+      "contentType": "image/jpeg",
+      "collectionTitle": "Wrap Platters",
+      "collectionHandle": "empanadas-and-wrap-platters",
+      "kind": "collection-cover"
+    }
+  ],
+  "products": [
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/files/OrganicAssortedTea.jpg?v=1777360798",
+      "path": "sources/freshfoodgeneration.com/products/organic-assorted-tea.jpg",
+      "bytes": 1904857,
+      "contentType": "image/jpeg",
+      "productTitle": "Organic Assorted Tea",
+      "productHandle": "organic-assorted-tea",
+      "productType": "Family Style Catering Tray",
+      "tags": [
+        "drinks"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/files/IMG_37432.jpg?v=1777359306",
+      "path": "sources/freshfoodgeneration.com/products/organic-brewed-hot-coffee-ground-works.jpg",
+      "bytes": 1843517,
+      "contentType": "image/jpeg",
+      "productTitle": "Organic Brewed Hot Coffee - Ground Works",
+      "productHandle": "organic-brewed-hot-coffee-ground-works",
+      "productType": "Family Style Catering Tray",
+      "tags": [
+        "drinks"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/files/IMG_0274.jpg?v=1777316184",
+      "path": "sources/freshfoodgeneration.com/products/disposable-food-warmers-1.jpg",
+      "bytes": 2292901,
+      "contentType": "image/jpeg",
+      "productTitle": "Disposable Food Warmers",
+      "productHandle": "disposable-food-warmers",
+      "productType": "",
+      "tags": [
+        "Papergoods"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/files/IMG_0276.jpg?v=1777316187",
+      "path": "sources/freshfoodgeneration.com/products/disposable-food-warmers-2.jpg",
+      "bytes": 1700271,
+      "contentType": "image/jpeg",
+      "productTitle": "Disposable Food Warmers",
+      "productHandle": "disposable-food-warmers",
+      "productType": "",
+      "tags": [
+        "Papergoods"
+      ],
+      "imageIndex": 2,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/files/IMG_0275.jpg?v=1777316184",
+      "path": "sources/freshfoodgeneration.com/products/disposable-food-warmers-3.jpg",
+      "bytes": 2215275,
+      "contentType": "image/jpeg",
+      "productTitle": "Disposable Food Warmers",
+      "productHandle": "disposable-food-warmers",
+      "productType": "",
+      "tags": [
+        "Papergoods"
+      ],
+      "imageIndex": 3,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/files/IMG_0278.jpg?v=1777316184",
+      "path": "sources/freshfoodgeneration.com/products/disposable-food-warmers-4.jpg",
+      "bytes": 2110939,
+      "contentType": "image/jpeg",
+      "productTitle": "Disposable Food Warmers",
+      "productHandle": "disposable-food-warmers",
+      "productType": "",
+      "tags": [
+        "Papergoods"
+      ],
+      "imageIndex": 4,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/files/0Z3A1861.jpg?v=1720444432",
+      "path": "sources/freshfoodgeneration.com/products/chimichurri-steak-boxed-meal-ginger-cole-slaw-copy.jpg",
+      "bytes": 213032,
+      "contentType": "image/jpeg",
+      "productTitle": "Chimichurri Steak Boxed Meal - Collard Greens",
+      "productHandle": "chimichurri-steak-boxed-meal-ginger-cole-slaw-copy",
+      "productType": "",
+      "tags": [],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/files/0Z3A1861.jpg?v=1720444432",
+      "path": "sources/freshfoodgeneration.com/products/chimichurri-steak-boxed-meal-honey-kale-salad-copy.jpg",
+      "bytes": 213032,
+      "contentType": "image/jpeg",
+      "productTitle": "Chimichurri Steak Boxed Meal - Ginger Cole Slaw",
+      "productHandle": "chimichurri-steak-boxed-meal-honey-kale-salad-copy",
+      "productType": "",
+      "tags": [],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/files/0Z3A1861.jpg?v=1720444432",
+      "path": "sources/freshfoodgeneration.com/products/sample-steak.jpg",
+      "bytes": 213032,
+      "contentType": "image/jpeg",
+      "productTitle": "Chimichurri Steak Boxed Meal - Honey Kale Salad",
+      "productHandle": "sample-steak",
+      "productType": "",
+      "tags": [],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/files/DSCF7655_a815d80c-65bd-4166-b886-697e1d5933fb.jpg?v=1752354982",
+      "path": "sources/freshfoodgeneration.com/products/fried-and-breaded-jerk-tofu.jpg",
+      "bytes": 1096158,
+      "contentType": "image/jpeg",
+      "productTitle": "Fried and Breaded Jerk Tofu",
+      "productHandle": "fried-and-breaded-jerk-tofu",
+      "productType": "Family Style Catering Tray",
+      "tags": [],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/files/DSCF7782_eacf3cec-b311-4c65-81d9-6feba4022cf3.jpg?v=1751656301",
+      "path": "sources/freshfoodgeneration.com/products/charcuterie-skewers-1.jpg",
+      "bytes": 1293748,
+      "contentType": "image/jpeg",
+      "productTitle": "Charcuterie Skewers",
+      "productHandle": "charcuterie-skewers",
+      "productType": "",
+      "tags": [
+        "appetizers"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/files/DSCF7727.jpg?v=1751061430",
+      "path": "sources/freshfoodgeneration.com/products/charcuterie-skewers-2.jpg",
+      "bytes": 1409712,
+      "contentType": "image/jpeg",
+      "productTitle": "Charcuterie Skewers",
+      "productHandle": "charcuterie-skewers",
+      "productType": "",
+      "tags": [
+        "appetizers"
+      ],
+      "imageIndex": 2,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/files/0Z3A0738_1733cf01-1006-465a-97cf-0973b7d0a94f.jpg?v=1749493673",
+      "path": "sources/freshfoodgeneration.com/products/lets-meet-talk-wrap-package-1.jpg",
+      "bytes": 464363,
+      "contentType": "image/jpeg",
+      "productTitle": "Let's Meet & Talk Wrap Package",
+      "productHandle": "lets-meet-talk-wrap-package",
+      "productType": "",
+      "tags": [
+        "catering package deals"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/products/Jerk-Chicken-Wrap.webp?v=1749493673",
+      "path": "sources/freshfoodgeneration.com/products/lets-meet-talk-wrap-package-2.webp",
+      "bytes": 125655,
+      "contentType": "image/jpeg",
+      "productTitle": "Let's Meet & Talk Wrap Package",
+      "productHandle": "lets-meet-talk-wrap-package",
+      "productType": "",
+      "tags": [
+        "catering package deals"
+      ],
+      "imageIndex": 2,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/products/0Z3A0736.jpg?v=1675030132",
+      "path": "sources/freshfoodgeneration.com/products/lets-meet-talk-wrap-package-3.jpg",
+      "bytes": 350156,
+      "contentType": "image/jpeg",
+      "productTitle": "Let's Meet & Talk Wrap Package",
+      "productHandle": "lets-meet-talk-wrap-package",
+      "productType": "",
+      "tags": [
+        "catering package deals"
+      ],
+      "imageIndex": 3,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/products/0Z3A0737_1.jpg?v=1675030374",
+      "path": "sources/freshfoodgeneration.com/products/lets-meet-talk-wrap-package-4.jpg",
+      "bytes": 380193,
+      "contentType": "image/jpeg",
+      "productTitle": "Let's Meet & Talk Wrap Package",
+      "productHandle": "lets-meet-talk-wrap-package",
+      "productType": "",
+      "tags": [
+        "catering package deals"
+      ],
+      "imageIndex": 4,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/files/chipsmr2.gallery-small.jpg?v=1749490373",
+      "path": "sources/freshfoodgeneration.com/products/tortilla-chips.jpg",
+      "bytes": 2839,
+      "contentType": "image/jpeg",
+      "productTitle": "Tortilla Chips & Chipotle Aioli",
+      "productHandle": "tortilla-chips",
+      "productType": "",
+      "tags": [
+        "desserts & snacks"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/files/BF1A1073copy2.jpg?v=1748889841",
+      "path": "sources/freshfoodgeneration.com/products/empanada-party-1.jpg",
+      "bytes": 485055,
+      "contentType": "image/jpeg",
+      "productTitle": "Empanada Party",
+      "productHandle": "empanada-party-1",
+      "productType": "",
+      "tags": [
+        "catering package deals"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/files/SalmonPackage.jpg?v=1748805685",
+      "path": "sources/freshfoodgeneration.com/products/salmon-catering-package.jpg",
+      "bytes": 471190,
+      "contentType": "image/jpeg",
+      "productTitle": "Red's Best Salmon - Build Your Own Catering Package",
+      "productHandle": "salmon-catering-package",
+      "productType": "",
+      "tags": [
+        "catering package deals"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/files/DSCF7800_4c0a086e-34f0-48a8-9b9f-8d1141e8f9c5.jpg?v=1751653095",
+      "path": "sources/freshfoodgeneration.com/products/premium-jerk-chicken-bone-in-skin-on-thighs.jpg",
+      "bytes": 1964489,
+      "contentType": "image/jpeg",
+      "productTitle": "Premium Jerk Chicken -Bone In, Skin On Thighs",
+      "productHandle": "premium-jerk-chicken-bone-in-skin-on-thighs",
+      "productType": "",
+      "tags": [
+        "Dairy Free",
+        "gluten free",
+        "spicy"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/files/0Z3A1810_e8c0b1b6-e4ed-4af3-964d-0ed859f7234a.jpg?v=1746667343",
+      "path": "sources/freshfoodgeneration.com/products/lets-eat-build-your-own-package-1.jpg",
+      "bytes": 663995,
+      "contentType": "image/jpeg",
+      "productTitle": "Let's Eat - Build Your Own Package",
+      "productHandle": "lets-eat-build-your-own-package-1",
+      "productType": "",
+      "tags": [
+        "catering package deals"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/files/ChimmiChurriSteakPackage.jpg?v=1746966807",
+      "path": "sources/freshfoodgeneration.com/products/steak-test-1.jpg",
+      "bytes": 696661,
+      "contentType": "image/jpeg",
+      "productTitle": "Butcher's Steak Catering- Build Your Own Package",
+      "productHandle": "steak-test-1",
+      "productType": "",
+      "tags": [
+        "catering package deals"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/files/LambKofta.jpg?v=1725475439",
+      "path": "sources/freshfoodgeneration.com/products/lamb-kofta-buffet-tray.jpg",
+      "bytes": 382542,
+      "contentType": "image/jpeg",
+      "productTitle": "Curried Lamb Meatballs Buffet Tray",
+      "productHandle": "lamb-kofta-buffet-tray",
+      "productType": "Individual FBoxed Lunch",
+      "tags": [
+        "Dairy Free",
+        "family style catering trays",
+        "Family Style Entrees",
+        "gluten free",
+        "Non-Spicy"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/files/DSCF7807.jpg?v=1751655666",
+      "path": "sources/freshfoodgeneration.com/products/jerk-chicken-buffet-tray-copy-1.jpg",
+      "bytes": 1677819,
+      "contentType": "image/jpeg",
+      "productTitle": "Butcher's Steak Buffet Tray",
+      "productHandle": "jerk-chicken-buffet-tray-copy",
+      "productType": "",
+      "tags": [
+        "Dairy Free",
+        "gluten free"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/files/0Z3A1755.jpg?v=1751655666",
+      "path": "sources/freshfoodgeneration.com/products/jerk-chicken-buffet-tray-copy-2.jpg",
+      "bytes": 380707,
+      "contentType": "image/jpeg",
+      "productTitle": "Butcher's Steak Buffet Tray",
+      "productHandle": "jerk-chicken-buffet-tray-copy",
+      "productType": "",
+      "tags": [
+        "Dairy Free",
+        "gluten free"
+      ],
+      "imageIndex": 2,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/files/0Z3A9389.jpg?v=1706997054",
+      "path": "sources/freshfoodgeneration.com/products/20-mini-sweet-potato-spinach-and-goat-cheese-empanadas.jpg",
+      "bytes": 428582,
+      "contentType": "image/jpeg",
+      "productTitle": "20 Mini Sweet Potato, Spinach and Goat Cheese Empanadas",
+      "productHandle": "20-mini-sweet-potato-spinach-and-goat-cheese-empanadas",
+      "productType": "",
+      "tags": [
+        "appetizers",
+        "Contains Gluten & Dairy",
+        "empanadas and wrap platters",
+        "Vegetarian"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/files/CoconutRice1.jpg?v=1720443931",
+      "path": "sources/freshfoodgeneration.com/products/base-1.jpg",
+      "bytes": 329352,
+      "contentType": "image/jpeg",
+      "productTitle": "Catering Package Rice",
+      "productHandle": "base",
+      "productType": "",
+      "tags": [],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/files/0Z3A1737.jpg?v=1720445168",
+      "path": "sources/freshfoodgeneration.com/products/base-2.jpg",
+      "bytes": 411856,
+      "contentType": "image/jpeg",
+      "productTitle": "Catering Package Rice",
+      "productHandle": "base",
+      "productType": "",
+      "tags": [],
+      "imageIndex": 2,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/files/0Z3A1737.jpg?v=1720445168",
+      "path": "sources/freshfoodgeneration.com/products/wild-rice.jpg",
+      "bytes": 411856,
+      "contentType": "image/jpeg",
+      "productTitle": "Wild Rice",
+      "productHandle": "wild-rice",
+      "productType": "",
+      "tags": [
+        "Dairy Free",
+        "gluten free",
+        "Vegan"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/files/Ceaser.jpg?v=1720445260",
+      "path": "sources/freshfoodgeneration.com/products/kale-caesar-salad.jpg",
+      "bytes": 420787,
+      "contentType": "image/jpeg",
+      "productTitle": "Kale Caesar Salad",
+      "productHandle": "kale-caesar-salad",
+      "productType": "",
+      "tags": [
+        "gluten free",
+        "Vegetarian"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/files/0Z3A1831.jpg?v=1713801790",
+      "path": "sources/freshfoodgeneration.com/products/blue-lagoon-smoothie-bowl.jpg",
+      "bytes": 280244,
+      "contentType": "image/jpeg",
+      "productTitle": "Blue Lagoon Smoothie Bowl",
+      "productHandle": "blue-lagoon-smoothie-bowl",
+      "productType": "",
+      "tags": [],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/files/SmoothieBowlPhoto.jpg?v=1713650332",
+      "path": "sources/freshfoodgeneration.com/products/soca-steel-drums-dragon-fruit-smoothie-bowl.jpg",
+      "bytes": 331275,
+      "contentType": "image/jpeg",
+      "productTitle": "Soca & Steel Drums Dragon Fruit Smoothie Bowl",
+      "productHandle": "soca-steel-drums-dragon-fruit-smoothie-bowl",
+      "productType": "",
+      "tags": [],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/files/ServingTongs.jpg?v=1774394423",
+      "path": "sources/freshfoodgeneration.com/products/free-serving-utensils.jpg",
+      "bytes": 10870,
+      "contentType": "image/jpeg",
+      "productTitle": "Serving Utensil",
+      "productHandle": "free-serving-utensils",
+      "productType": "",
+      "tags": [
+        "Papergoods"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/files/BalsamicDressing.jpg?v=1708822617",
+      "path": "sources/freshfoodgeneration.com/products/salad-dressing.jpg",
+      "bytes": 3955,
+      "contentType": "image/jpeg",
+      "productTitle": "Salad Dressing",
+      "productHandle": "salad-dressing",
+      "productType": "",
+      "tags": [],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/products/Untitleddesign-5.png?v=1678572761",
+      "path": "sources/freshfoodgeneration.com/products/plate-cutlery-napkin-set-1.png",
+      "bytes": 326849,
+      "contentType": "image/png",
+      "productTitle": "Plate, Cutlery & Napkin Set",
+      "productHandle": "plate-cutlery-napkin-set",
+      "productType": "",
+      "tags": [
+        "Papergoods"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/products/IMG_0124.jpg?v=1678572803",
+      "path": "sources/freshfoodgeneration.com/products/plate-cutlery-napkin-set-2.jpg",
+      "bytes": 705094,
+      "contentType": "image/jpeg",
+      "productTitle": "Plate, Cutlery & Napkin Set",
+      "productHandle": "plate-cutlery-napkin-set",
+      "productType": "",
+      "tags": [
+        "Papergoods"
+      ],
+      "imageIndex": 2,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/products/takeout_cutlery4.jpg?v=1676226711",
+      "path": "sources/freshfoodgeneration.com/products/compostable-cutlery.jpg",
+      "bytes": 72960,
+      "contentType": "image/jpeg",
+      "productTitle": "Compostable Cutlery",
+      "productHandle": "compostable-cutlery",
+      "productType": "",
+      "tags": [
+        "Papergoods"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/files/0Z3A9361.jpg?v=1706996757",
+      "path": "sources/freshfoodgeneration.com/products/mini-beef-empanadas.jpg",
+      "bytes": 273160,
+      "contentType": "image/jpeg",
+      "productTitle": "20 Mini Beef Empanadas",
+      "productHandle": "mini-beef-empanadas",
+      "productType": "",
+      "tags": [
+        "appetizers",
+        "Contains Gluten & Dairy",
+        "empanadas and wrap platters"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/products/AW4P7.webp?v=1675263984",
+      "path": "sources/freshfoodgeneration.com/products/poland-spring-bottled-water.webp",
+      "bytes": 20599,
+      "contentType": "image/jpeg",
+      "productTitle": "Poland Spring Bottled Water",
+      "productHandle": "poland-spring-bottled-water",
+      "productType": "",
+      "tags": [
+        "drinks"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/products/image_530x_2x_7f5dc68a-ae70-4998-abbb-5b5cf3204cd5.webp?v=1675263836",
+      "path": "sources/freshfoodgeneration.com/products/natalies-orchid-island-lemonade.webp",
+      "bytes": 294213,
+      "contentType": "image/jpeg",
+      "productTitle": "Natalie's Island Lemonade",
+      "productHandle": "natalies-orchid-island-lemonade",
+      "productType": "",
+      "tags": [
+        "drinks"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/products/Screen-Shot-2022-05-21-at-4.21.44-PM.webp?v=1675263534",
+      "path": "sources/freshfoodgeneration.com/products/maine-root-ginger-beer.webp",
+      "bytes": 105879,
+      "contentType": "image/jpeg",
+      "productTitle": "Maine Root Ginger Beer",
+      "productHandle": "maine-root-ginger-beer",
+      "productType": "",
+      "tags": [
+        "drinks"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/products/Screen-Shot-2022-05-21-at-4.03.36-PM.webp?v=1675263326",
+      "path": "sources/freshfoodgeneration.com/products/assorted-spindrift-seltzer-water.webp",
+      "bytes": 30715,
+      "contentType": "image/jpeg",
+      "productTitle": "Assorted Spindrift Seltzer",
+      "productHandle": "assorted-spindrift-seltzer-water",
+      "productType": "",
+      "tags": [
+        "drinks"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/products/Clarks.webp?v=1675263157",
+      "path": "sources/freshfoodgeneration.com/products/clarkes-cakes-cookies-vegan-chocolate-chip-cookie.webp",
+      "bytes": 111738,
+      "contentType": "image/jpeg",
+      "productTitle": "Vegan Chocolate Chip Cookie",
+      "productHandle": "clarkes-cakes-cookies-vegan-chocolate-chip-cookie",
+      "productType": "",
+      "tags": [
+        "Contains Gluten",
+        "desserts & snacks",
+        "Vegan"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/products/Screen-Shot-2022-05-23-at-3.44.19-PM.webp?v=1675262938",
+      "path": "sources/freshfoodgeneration.com/products/triple-chocolate-brownies.webp",
+      "bytes": 109605,
+      "contentType": "image/jpeg",
+      "productTitle": "Triple Chocolate Brownies",
+      "productHandle": "triple-chocolate-brownies",
+      "productType": "",
+      "tags": [
+        "Contains Gluten & Dairy",
+        "desserts & snacks"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/products/0Z3A0728.jpg?v=1675262746",
+      "path": "sources/freshfoodgeneration.com/products/dessert-platter.jpg",
+      "bytes": 281343,
+      "contentType": "image/jpeg",
+      "productTitle": "Dessert Platter",
+      "productHandle": "dessert-platter",
+      "productType": "",
+      "tags": [
+        "Contains Gluten & Dairy",
+        "desserts & snacks"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/files/0Z3A9391.jpg?v=1706996829",
+      "path": "sources/freshfoodgeneration.com/products/20-mini-empanadas.jpg",
+      "bytes": 306954,
+      "contentType": "image/jpeg",
+      "productTitle": "20 Mini Chicken Empanadas",
+      "productHandle": "20-mini-empanadas",
+      "productType": "",
+      "tags": [
+        "appetizers",
+        "Contains Gluten & Dairy",
+        "empanadas and wrap platters"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/products/Burger-Slider.webp?v=1675033253",
+      "path": "sources/freshfoodgeneration.com/products/20-grass-fed-burger-sliders.webp",
+      "bytes": 117585,
+      "contentType": "image/jpeg",
+      "productTitle": "20 Grass-Fed Burger Sliders",
+      "productHandle": "20-grass-fed-burger-sliders",
+      "productType": "",
+      "tags": [
+        "appetizers",
+        "Contains Gluten",
+        "Dairy Free"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/products/Chicken-Slider.webp?v=1675033146",
+      "path": "sources/freshfoodgeneration.com/products/20-buttermilk-fried-chicken-sliders.webp",
+      "bytes": 130984,
+      "contentType": "image/jpeg",
+      "productTitle": "20 Buttermilk Chicken Sliders",
+      "productHandle": "20-buttermilk-fried-chicken-sliders",
+      "productType": "",
+      "tags": [
+        "appetizers",
+        "Contains Gluten & Dairy"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/products/Jerk-Chicken-Slider_1.webp?v=1675033019",
+      "path": "sources/freshfoodgeneration.com/products/20-jerk-jackfruit-sliders.webp",
+      "bytes": 148353,
+      "contentType": "image/jpeg",
+      "productTitle": "20 Jerk Jackfruit Sliders",
+      "productHandle": "20-jerk-jackfruit-sliders",
+      "productType": "",
+      "tags": [
+        "appetizers",
+        "Contains Gluten",
+        "Vegan",
+        "Vegetarian"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/products/Jerk-Chicken-Slider.webp?v=1675032897",
+      "path": "sources/freshfoodgeneration.com/products/20-jerk-chicken-sliders.webp",
+      "bytes": 148353,
+      "contentType": "image/jpeg",
+      "productTitle": "20 Jerk Chicken Sliders",
+      "productHandle": "20-jerk-chicken-sliders",
+      "productType": "",
+      "tags": [
+        "appetizers",
+        "Contains Gluten"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/products/0Z3A0708.jpg?v=1675032626",
+      "path": "sources/freshfoodgeneration.com/products/jerk-chicken-kabobs.jpg",
+      "bytes": 339953,
+      "contentType": "image/jpeg",
+      "productTitle": "20 Jerk Chicken Skewers",
+      "productHandle": "jerk-chicken-kabobs",
+      "productType": "",
+      "tags": [
+        "appetizers",
+        "Dairy Free",
+        "gluten free",
+        "spicy"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/products/0Z3A0735.jpg?v=1675032103",
+      "path": "sources/freshfoodgeneration.com/products/roasted-vegetable-platter.jpg",
+      "bytes": 355527,
+      "contentType": "image/jpeg",
+      "productTitle": "Roasted Vegetable Platter",
+      "productHandle": "roasted-vegetable-platter",
+      "productType": "",
+      "tags": [
+        "appetizers",
+        "gluten free"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/products/0Z3A0729.jpg?v=1675031830",
+      "path": "sources/freshfoodgeneration.com/products/cheese-platter.jpg",
+      "bytes": 348344,
+      "contentType": "image/jpeg",
+      "productTitle": "Cheese Platter",
+      "productHandle": "cheese-platter",
+      "productType": "",
+      "tags": [
+        "appetizers",
+        "Contains Gluten & Dairy"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/products/0Z3A0732.jpg?v=1675031707",
+      "path": "sources/freshfoodgeneration.com/products/fruit-platter.jpg",
+      "bytes": 305239,
+      "contentType": "image/jpeg",
+      "productTitle": "Assorted Fruit Platter",
+      "productHandle": "fruit-platter",
+      "productType": "",
+      "tags": [
+        "appetizers",
+        "Vegan"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/products/0Z3A0737_1.jpg?v=1675030374",
+      "path": "sources/freshfoodgeneration.com/products/sweet-potato-and-goat-cheese-wrap-platter.jpg",
+      "bytes": 380193,
+      "contentType": "image/jpeg",
+      "productTitle": "Sweet Potato Wrap Platter",
+      "productHandle": "sweet-potato-and-goat-cheese-wrap-platter",
+      "productType": "",
+      "tags": [
+        "Contains Gluten & Dairy",
+        "empanadas and wrap platters"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/products/0Z3A0736.jpg?v=1675030132",
+      "path": "sources/freshfoodgeneration.com/products/mixed-kale-and-chicken-wrap-platter.jpg",
+      "bytes": 350156,
+      "contentType": "image/jpeg",
+      "productTitle": "Honey Kale Chicken Wrap Platter",
+      "productHandle": "mixed-kale-and-chicken-wrap-platter",
+      "productType": "",
+      "tags": [
+        "empanadas and wrap platters"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/products/0Z3A0745.jpg?v=1674950785",
+      "path": "sources/freshfoodgeneration.com/products/assorted-wrap-platter-12-wraps.jpg",
+      "bytes": 477420,
+      "contentType": "image/jpeg",
+      "productTitle": "Assorted Wrap Platter",
+      "productHandle": "assorted-wrap-platter-12-wraps",
+      "productType": "",
+      "tags": [
+        "Contains Gluten & Dairy",
+        "empanadas and wrap platters"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/products/Jerk-Chicken-Wrap.webp?v=1749493673",
+      "path": "sources/freshfoodgeneration.com/products/jerk-chicken-wrap-platter.webp",
+      "bytes": 125655,
+      "contentType": "image/jpeg",
+      "productTitle": "Jerk Chicken Wrap Platter",
+      "productHandle": "jerk-chicken-wrap-platter",
+      "productType": "",
+      "tags": [
+        "Contains Gluten",
+        "empanadas and wrap platters"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/files/0Z3A1837.jpg?v=1720443880",
+      "path": "sources/freshfoodgeneration.com/products/garden-salad-buffet-tray-10-to-12-servings.jpg",
+      "bytes": 246731,
+      "contentType": "image/jpeg",
+      "productTitle": "Garden Salad Buffet Tray",
+      "productHandle": "garden-salad-buffet-tray-10-to-12-servings",
+      "productType": "",
+      "tags": [
+        "Dairy Free",
+        "gluten free",
+        "Vegan"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/files/0Z3A1771.jpg?v=1720444901",
+      "path": "sources/freshfoodgeneration.com/products/chipotle-chicken-buffet-tray-10-to-12-servings.jpg",
+      "bytes": 330294,
+      "contentType": "image/jpeg",
+      "productTitle": "Chipotle Chicken Buffet Tray",
+      "productHandle": "chipotle-chicken-buffet-tray-10-to-12-servings",
+      "productType": "",
+      "tags": [
+        "Dairy Free",
+        "Family Style Entrees",
+        "gluten free"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/files/JerkTray1.jpg?v=1720444127",
+      "path": "sources/freshfoodgeneration.com/products/jerk-chicken-buffet-tray-10-to-12-servings.jpg",
+      "bytes": 321408,
+      "contentType": "image/jpeg",
+      "productTitle": "Jerk Chicken Buffet Tray",
+      "productHandle": "jerk-chicken-buffet-tray-10-to-12-servings",
+      "productType": "",
+      "tags": [
+        "Dairy Free",
+        "gluten free",
+        "spicy"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/files/0Z3A1809.jpg?v=1720445301",
+      "path": "sources/freshfoodgeneration.com/products/sweet-plantains-buffet-tray-10-to-12-servings.jpg",
+      "bytes": 256031,
+      "contentType": "image/jpeg",
+      "productTitle": "Sweet Plantains Buffet Tray",
+      "productHandle": "sweet-plantains-buffet-tray-10-to-12-servings",
+      "productType": "",
+      "tags": [
+        "gluten free",
+        "Vegan"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/files/DSCF7796_5139ae0c-8a5b-4bcf-b168-e3d17aea4ba1.jpg?v=1751653030",
+      "path": "sources/freshfoodgeneration.com/products/collard-greens-half-tray-10-to-12-servings.jpg",
+      "bytes": 1802102,
+      "contentType": "image/jpeg",
+      "productTitle": "Collard Greens Tray",
+      "productHandle": "collard-greens-half-tray-10-to-12-servings",
+      "productType": "",
+      "tags": [
+        "gluten free",
+        "Vegan"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/products/Rasta-Pasta.webp?v=1674943348",
+      "path": "sources/freshfoodgeneration.com/products/rasta-pasta-half-tray.webp",
+      "bytes": 97571,
+      "contentType": "image/jpeg",
+      "productTitle": "Rasta Pasta Buffet Tray",
+      "productHandle": "rasta-pasta-half-tray",
+      "productType": "",
+      "tags": [
+        "Contains Gluten",
+        "Vegan"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/files/0Z3A1772.jpg?v=1720444537",
+      "path": "sources/freshfoodgeneration.com/products/jerk-jackfruit-half-tray-10-to-12-servings.jpg",
+      "bytes": 374038,
+      "contentType": "image/jpeg",
+      "productTitle": "Jerk Jackfruit Buffet Tray",
+      "productHandle": "jerk-jackfruit-half-tray-10-to-12-servings",
+      "productType": "",
+      "tags": [],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/files/HoneKale.jpg?v=1720444677",
+      "path": "sources/freshfoodgeneration.com/products/honey-kale-squash-salad-buffet-tray-10-to-12-servings.jpg",
+      "bytes": 336005,
+      "contentType": "image/jpeg",
+      "productTitle": "Honey Kale Squash Salad Tray",
+      "productHandle": "honey-kale-squash-salad-buffet-tray-10-to-12-servings",
+      "productType": "",
+      "tags": [
+        "gluten free",
+        "Vegetarian"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/products/Screen-Shot-2022-05-21-at-4.40.45-PM_1d680fd8-e81a-4281-8c93-92abdbf3a359.webp?v=1674942590",
+      "path": "sources/freshfoodgeneration.com/products/delicata-squash-and-arugula-salad-buffet-tray-10-to-12-servings.webp",
+      "bytes": 150660,
+      "contentType": "image/jpeg",
+      "productTitle": "Squash & Arugula Salad Tray",
+      "productHandle": "delicata-squash-and-arugula-salad-buffet-tray-10-to-12-servings",
+      "productType": "",
+      "tags": [
+        "Contains Gluten & Dairy"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/files/CoconutRice1.jpg?v=1720443931",
+      "path": "sources/freshfoodgeneration.com/products/coconut-rice-buffet-tray-10-to-12-servings.jpg",
+      "bytes": 329352,
+      "contentType": "image/jpeg",
+      "productTitle": "Coconut Rice Buffet Tray",
+      "productHandle": "coconut-rice-buffet-tray-10-to-12-servings",
+      "productType": "",
+      "tags": [
+        "Dairy Free",
+        "gluten free",
+        "Vegan"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/products/Mac-and-Cheese.webp?v=1674942330",
+      "path": "sources/freshfoodgeneration.com/products/baked-crispy-mac-and-vermont-cheese-tray-10-to-12-servings.webp",
+      "bytes": 128977,
+      "contentType": "image/jpeg",
+      "productTitle": "Baked Crispy Mac & Cheese",
+      "productHandle": "baked-crispy-mac-and-vermont-cheese-tray-10-to-12-servings",
+      "productType": "",
+      "tags": [
+        "Contains Gluten & Dairy"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/files/0Z3A1780.jpg?v=1720202499",
+      "path": "sources/freshfoodgeneration.com/products/reds-best-salmon-full-tray-10-servings.jpg",
+      "bytes": 293997,
+      "contentType": "image/jpeg",
+      "productTitle": "Red's Best Salmon Tray",
+      "productHandle": "reds-best-salmon-full-tray-10-servings",
+      "productType": "",
+      "tags": [
+        "family style catering trays"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/files/DSCF7772.jpg?v=1751653548",
+      "path": "sources/freshfoodgeneration.com/products/mixed-kale-and-chicken-wrap-boxed-lunch.jpg",
+      "bytes": 883668,
+      "contentType": "image/jpeg",
+      "productTitle": "Honey Chicken Kale Wrap with Tortilla Chips",
+      "productHandle": "mixed-kale-and-chicken-wrap-boxed-lunch",
+      "productType": "",
+      "tags": [
+        "Contains Gluten",
+        "Contains Soy",
+        "Individual Boxed Lunch"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/files/DSCF7776.jpg?v=1751061429",
+      "path": "sources/freshfoodgeneration.com/products/sweet-potato-and-goat-cheese-wrap-boxed-lunch.jpg",
+      "bytes": 1189346,
+      "contentType": "image/jpeg",
+      "productTitle": "Sweet Potato Wrap with Tortilla Chips - Boxed Meal",
+      "productHandle": "sweet-potato-and-goat-cheese-wrap-boxed-lunch",
+      "productType": "",
+      "tags": [
+        "Contains Gluten & Dairy",
+        "Individual Boxed Lunch"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/files/DSCF7735.jpg?v=1751061429",
+      "path": "sources/freshfoodgeneration.com/products/jerk-chicken-wrap-boxed-lunch.jpg",
+      "bytes": 1296853,
+      "contentType": "image/jpeg",
+      "productTitle": "Jerk Chicken Wrap with Tortilla Chips",
+      "productHandle": "jerk-chicken-wrap-boxed-lunch",
+      "productType": "",
+      "tags": [
+        "Contains Gluten",
+        "Individual Boxed Lunch"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/products/Screen-Shot-2022-05-24-at-8.50.10-AM.webp?v=1674940177",
+      "path": "sources/freshfoodgeneration.com/products/honey-kale-squash-salad-boxed-lunch.webp",
+      "bytes": 158437,
+      "contentType": "image/jpeg",
+      "productTitle": "Honey Kale Chicken Salad - Boxed Meal",
+      "productHandle": "honey-kale-squash-salad-boxed-lunch",
+      "productType": "",
+      "tags": [
+        "gluten free",
+        "Individual Boxed Lunch"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/products/Screen-Shot-2022-05-21-at-4.40.45-PM.webp?v=1674939111",
+      "path": "sources/freshfoodgeneration.com/products/delicata-squash-and-arugula-salad-boxed-lunch.webp",
+      "bytes": 150660,
+      "contentType": "image/jpeg",
+      "productTitle": "Delicata Squash Salad Boxed Meal",
+      "productHandle": "delicata-squash-and-arugula-salad-boxed-lunch",
+      "productType": "Individual Boxed Lunch",
+      "tags": [
+        "Contains Gluten & Dairy",
+        "Contains Nuts",
+        "Individual Boxed Lunch"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/files/SalmonBoxed.jpg?v=1720445121",
+      "path": "sources/freshfoodgeneration.com/products/reds-best-salmon.jpg",
+      "bytes": 203187,
+      "contentType": "image/jpeg",
+      "productTitle": "Salmon - Boxed Meal",
+      "productHandle": "reds-best-salmon",
+      "productType": "Individual Boxed Lunch",
+      "tags": [
+        "Dairy Free",
+        "gluten free",
+        "Individual Boxed Lunch",
+        "nut free"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/files/0Z3A1882.jpg?v=1720444844",
+      "path": "sources/freshfoodgeneration.com/products/jerk-jackfruit.jpg",
+      "bytes": 213438,
+      "contentType": "image/jpeg",
+      "productTitle": "Jerk Jackfruit - Boxed Meal",
+      "productHandle": "jerk-jackfruit",
+      "productType": "Individual Boxed Lunch",
+      "tags": [
+        "Dairy Free",
+        "gluten free",
+        "Individual Boxed Lunch",
+        "Vegan"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/files/RedBeanBoxed.jpg?v=1720445086",
+      "path": "sources/freshfoodgeneration.com/products/red-bean-stew.jpg",
+      "bytes": 200223,
+      "contentType": "image/jpeg",
+      "productTitle": "Red Bean Stew - Boxed Meal",
+      "productHandle": "red-bean-stew",
+      "productType": "Individual Boxed Lunch",
+      "tags": [
+        "dairy free",
+        "gluten free",
+        "Individual Boxed Lunch",
+        "vegan"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/products/0Z3A0671.jpg?v=1673535193",
+      "path": "sources/freshfoodgeneration.com/products/curried-lamb-1-1.jpg",
+      "bytes": 330401,
+      "contentType": "image/jpeg",
+      "productTitle": "Curried Lamb Meatballs - Boxed Meal",
+      "productHandle": "curried-lamb-1",
+      "productType": "Individual Boxed Lunch",
+      "tags": [
+        "Dairy Free",
+        "gluten free",
+        "Individual Boxed Lunch",
+        "Non-Spicy"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/products/0Z3A0687_c13ed64e-a834-4d5f-adca-b151556c4843.jpg?v=1674938805",
+      "path": "sources/freshfoodgeneration.com/products/curried-lamb-1-2.jpg",
+      "bytes": 359173,
+      "contentType": "image/jpeg",
+      "productTitle": "Curried Lamb Meatballs - Boxed Meal",
+      "productHandle": "curried-lamb-1",
+      "productType": "Individual Boxed Lunch",
+      "tags": [
+        "Dairy Free",
+        "gluten free",
+        "Individual Boxed Lunch",
+        "Non-Spicy"
+      ],
+      "imageIndex": 2,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/files/0Z3A1856.jpg?v=1720542444",
+      "path": "sources/freshfoodgeneration.com/products/jerk-chicken.jpg",
+      "bytes": 216953,
+      "contentType": "image/jpeg",
+      "productTitle": "Jerk Chicken - Boxed Meal",
+      "productHandle": "jerk-chicken",
+      "productType": "Individual Boxed Lunch",
+      "tags": [
+        "dairy free",
+        "gluten free",
+        "Individual Boxed Lunch",
+        "nut free",
+        "spicy"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/products/0Z3A0694.jpg?v=1673532970",
+      "path": "sources/freshfoodgeneration.com/products/curried-lamb-1.jpg",
+      "bytes": 364000,
+      "contentType": "image/jpeg",
+      "productTitle": "Chipotle Chicken Boxed Meal",
+      "productHandle": "curried-lamb",
+      "productType": "Individual Boxed Lunch",
+      "tags": [
+        "Dairy Free",
+        "gluten free",
+        "Individual Boxed Lunch",
+        "Non-Spicy"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/products/0Z3A0687_00e9cfe2-2d30-4756-aace-84f96a164f40.jpg?v=1674938852",
+      "path": "sources/freshfoodgeneration.com/products/curried-lamb-2.jpg",
+      "bytes": 359173,
+      "contentType": "image/jpeg",
+      "productTitle": "Chipotle Chicken Boxed Meal",
+      "productHandle": "curried-lamb",
+      "productType": "Individual Boxed Lunch",
+      "tags": [
+        "Dairy Free",
+        "gluten free",
+        "Individual Boxed Lunch",
+        "Non-Spicy"
+      ],
+      "imageIndex": 2,
+      "kind": "product-image"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0695/8861/5450/files/RedBeanTray.jpg?v=1720202425",
+      "path": "sources/freshfoodgeneration.com/products/the-red-bean-plate-buffet-tray-10-12-servings.jpg",
+      "bytes": 407097,
+      "contentType": "image/jpeg",
+      "productTitle": "The Red Bean Buffet Tray",
+      "productHandle": "the-red-bean-plate-buffet-tray-10-12-servings",
+      "productType": "Family Style Catering Tray",
+      "tags": [
+        "Dairy Free",
+        "gluten free",
+        "Vegan",
+        "Vegetarian"
+      ],
+      "imageIndex": 1,
+      "kind": "product-image"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/Jerk_Chicken_180x180_crop_center.jpg?v=1672081784",
+      "path": "sources/freshfoodgeneration.com/pages/--jerk-chicken-180x180-crop-center.jpg",
+      "bytes": 19468,
+      "contentType": "image/jpeg",
+      "pagePath": "/",
+      "pageUrl": "https://www.freshfoodgeneration.com/",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/Jerk_Chicken_32x32_crop_center.jpg?v=1672081784",
+      "path": "sources/freshfoodgeneration.com/pages/--jerk-chicken-32x32-crop-center.jpg",
+      "bytes": 1851,
+      "contentType": "image/jpeg",
+      "pagePath": "/",
+      "pageUrl": "https://www.freshfoodgeneration.com/",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/Jerk_Chicken_194x194_crop_center.jpg?v=1672081784",
+      "path": "sources/freshfoodgeneration.com/pages/--jerk-chicken-194x194-crop-center.jpg",
+      "bytes": 22167,
+      "contentType": "image/jpeg",
+      "pagePath": "/",
+      "pageUrl": "https://www.freshfoodgeneration.com/",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/Jerk_Chicken_192x192_crop_center.jpg?v=1672081784",
+      "path": "sources/freshfoodgeneration.com/pages/--jerk-chicken-192x192-crop-center.jpg",
+      "bytes": 21171,
+      "contentType": "image/jpeg",
+      "pagePath": "/",
+      "pageUrl": "https://www.freshfoodgeneration.com/",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/Jerk_Chicken_16x16_crop_center.jpg?v=1672081784",
+      "path": "sources/freshfoodgeneration.com/pages/--jerk-chicken-16x16-crop-center.jpg",
+      "bytes": 1196,
+      "contentType": "image/jpeg",
+      "pagePath": "/",
+      "pageUrl": "https://www.freshfoodgeneration.com/",
+      "kind": "page-asset"
+    },
+    {
+      "url": "http://www.freshfoodgeneration.com/cdn/shop/files/DSCF7695_1200x1200.jpg?v=1756473277",
+      "path": "sources/freshfoodgeneration.com/pages/--dscf7695-1200x1200.jpg",
+      "bytes": 423392,
+      "contentType": "image/jpeg",
+      "pagePath": "/",
+      "pageUrl": "https://www.freshfoodgeneration.com/",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/Updated_LOGO-2.png?v=1754080819",
+      "path": "sources/freshfoodgeneration.com/pages/--updated-logo-2.png",
+      "bytes": 76661,
+      "contentType": "image/png",
+      "pagePath": "/",
+      "pageUrl": "https://www.freshfoodgeneration.com/",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/Updated_LOGO-2_1445x.png?v=1754080819",
+      "path": "sources/freshfoodgeneration.com/pages/--updated-logo-2-1445x.png",
+      "bytes": 76661,
+      "contentType": "image/png",
+      "pagePath": "/",
+      "pageUrl": "https://www.freshfoodgeneration.com/",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/CATERING_SPREAD_FIRST_PAGE.jpg?v=1751139002",
+      "path": "sources/freshfoodgeneration.com/pages/--catering-spread-first-page.jpg",
+      "bytes": 487921,
+      "contentType": "image/jpeg",
+      "pagePath": "/",
+      "pageUrl": "https://www.freshfoodgeneration.com/",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/CATERING_SPREAD_FIRST_PAGE_1445x.jpg?v=1751139002",
+      "path": "sources/freshfoodgeneration.com/pages/--catering-spread-first-page-1445x.jpg",
+      "bytes": 487921,
+      "contentType": "image/jpeg",
+      "pagePath": "/",
+      "pageUrl": "https://www.freshfoodgeneration.com/",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/FFN55_reduced.jpg?v=1751142974",
+      "path": "sources/freshfoodgeneration.com/pages/--ffn55-reduced.jpg",
+      "bytes": 1804310,
+      "contentType": "image/jpeg",
+      "pagePath": "/",
+      "pageUrl": "https://www.freshfoodgeneration.com/",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/FFN55_reduced_2890x.jpg?v=1751142974",
+      "path": "sources/freshfoodgeneration.com/pages/--ffn55-reduced-2890x.jpg",
+      "bytes": 785853,
+      "contentType": "image/jpeg",
+      "pagePath": "/",
+      "pageUrl": "https://www.freshfoodgeneration.com/",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/3_8aafe55c-1022-4379-8139-27a702fe4868.png?v=1754241217",
+      "path": "sources/freshfoodgeneration.com/pages/--3-8aafe55c-1022-4379-8139-27a702fe4868.png",
+      "bytes": 1770024,
+      "contentType": "image/png",
+      "pagePath": "/",
+      "pageUrl": "https://www.freshfoodgeneration.com/",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/3_8aafe55c-1022-4379-8139-27a702fe4868_1445x.png?v=1754241217",
+      "path": "sources/freshfoodgeneration.com/pages/--3-8aafe55c-1022-4379-8139-27a702fe4868-1445x.png",
+      "bytes": 1770024,
+      "contentType": "image/png",
+      "pagePath": "/",
+      "pageUrl": "https://www.freshfoodgeneration.com/",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/2_ada55130-88c8-4597-bcb8-4ddc3cde36f8.png?v=1754241217",
+      "path": "sources/freshfoodgeneration.com/pages/--2-ada55130-88c8-4597-bcb8-4ddc3cde36f8.png",
+      "bytes": 1414929,
+      "contentType": "image/png",
+      "pagePath": "/",
+      "pageUrl": "https://www.freshfoodgeneration.com/",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/2_ada55130-88c8-4597-bcb8-4ddc3cde36f8_1445x.png?v=1754241217",
+      "path": "sources/freshfoodgeneration.com/pages/--2-ada55130-88c8-4597-bcb8-4ddc3cde36f8-1445x.png",
+      "bytes": 1414929,
+      "contentType": "image/png",
+      "pagePath": "/",
+      "pageUrl": "https://www.freshfoodgeneration.com/",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/1_7ea59aa0-ac0d-4937-9048-f075c2b78e57.png?v=1754241217",
+      "path": "sources/freshfoodgeneration.com/pages/--1-7ea59aa0-ac0d-4937-9048-f075c2b78e57.png",
+      "bytes": 2028576,
+      "contentType": "image/png",
+      "pagePath": "/",
+      "pageUrl": "https://www.freshfoodgeneration.com/",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/1_7ea59aa0-ac0d-4937-9048-f075c2b78e57_1445x.png?v=1754241217",
+      "path": "sources/freshfoodgeneration.com/pages/--1-7ea59aa0-ac0d-4937-9048-f075c2b78e57-1445x.png",
+      "bytes": 2028576,
+      "contentType": "image/png",
+      "pagePath": "/",
+      "pageUrl": "https://www.freshfoodgeneration.com/",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/DSC02936.jpg?v=1751052014",
+      "path": "sources/freshfoodgeneration.com/pages/--dsc02936.jpg",
+      "bytes": 361158,
+      "contentType": "image/jpeg",
+      "pagePath": "/",
+      "pageUrl": "https://www.freshfoodgeneration.com/",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/DSC02936_1680x.jpg?v=1751052014",
+      "path": "sources/freshfoodgeneration.com/pages/--dsc02936-1680x.jpg",
+      "bytes": 343250,
+      "contentType": "image/jpeg",
+      "pagePath": "/",
+      "pageUrl": "https://www.freshfoodgeneration.com/",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/BF1A9715_d9388da1-a4ef-48d9-9300-56e52ff04055.jpg?v=1675818550",
+      "path": "sources/freshfoodgeneration.com/pages/collections--bf1a9715-d9388da1-a4ef-48d9-9300-56e52ff04055.jpg",
+      "bytes": 694019,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/BF1A9715_d9388da1-a4ef-48d9-9300-56e52ff04055_1680x.jpg?v=1675818550",
+      "path": "sources/freshfoodgeneration.com/pages/collections--bf1a9715-d9388da1-a4ef-48d9-9300-56e52ff04055-1680x.jpg",
+      "bytes": 568266,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/6_f5e2f7ec-2c21-4420-8d95-2eadd36bd98b.png?v=1757467468",
+      "path": "sources/freshfoodgeneration.com/pages/collections--6-f5e2f7ec-2c21-4420-8d95-2eadd36bd98b.png",
+      "bytes": 1439341,
+      "contentType": "image/png",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/6_f5e2f7ec-2c21-4420-8d95-2eadd36bd98b_1445x.png?v=1757467468",
+      "path": "sources/freshfoodgeneration.com/pages/collections--6-f5e2f7ec-2c21-4420-8d95-2eadd36bd98b-1445x.png",
+      "bytes": 1439341,
+      "contentType": "image/png",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/4_aa3f7dc1-fe4f-4b7c-8f3e-e06a4812ba03.png?v=1757467413",
+      "path": "sources/freshfoodgeneration.com/pages/collections--4-aa3f7dc1-fe4f-4b7c-8f3e-e06a4812ba03.png",
+      "bytes": 1691991,
+      "contentType": "image/png",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/4_aa3f7dc1-fe4f-4b7c-8f3e-e06a4812ba03_1445x.png?v=1757467413",
+      "path": "sources/freshfoodgeneration.com/pages/collections--4-aa3f7dc1-fe4f-4b7c-8f3e-e06a4812ba03-1445x.png",
+      "bytes": 1691991,
+      "contentType": "image/png",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/5_611113f8-cb27-4be5-9da3-3051c1606e53.png?v=1757467468",
+      "path": "sources/freshfoodgeneration.com/pages/collections--5-611113f8-cb27-4be5-9da3-3051c1606e53.png",
+      "bytes": 1594015,
+      "contentType": "image/png",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/5_611113f8-cb27-4be5-9da3-3051c1606e53_1445x.png?v=1757467468",
+      "path": "sources/freshfoodgeneration.com/pages/collections--5-611113f8-cb27-4be5-9da3-3051c1606e53-1445x.png",
+      "bytes": 1594015,
+      "contentType": "image/png",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/Reduced_Size_Catering_Menu.jpg?v=1712021186",
+      "path": "sources/freshfoodgeneration.com/pages/collections--reduced-size-catering-menu.jpg",
+      "bytes": 188190,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/Reduced_Size_Catering_Menu_1445x.jpg?v=1712021186",
+      "path": "sources/freshfoodgeneration.com/pages/collections--reduced-size-catering-menu-1445x.jpg",
+      "bytes": 188190,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/Updated_Catering_FAQ_Compressed_Page_1.jpg?v=1713306641",
+      "path": "sources/freshfoodgeneration.com/pages/collections--updated-catering-faq-compressed-page-1.jpg",
+      "bytes": 177536,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/Updated_Catering_FAQ_Compressed_Page_1_1445x.jpg?v=1713306641",
+      "path": "sources/freshfoodgeneration.com/pages/collections--updated-catering-faq-compressed-page-1-1445x.jpg",
+      "bytes": 177536,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/Sample_Invoice_2_Page_1.jpg?v=1712026082",
+      "path": "sources/freshfoodgeneration.com/pages/collections--sample-invoice-2-page-1.jpg",
+      "bytes": 184577,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/Sample_Invoice_2_Page_1_1680x.jpg?v=1712026082",
+      "path": "sources/freshfoodgeneration.com/pages/collections--sample-invoice-2-page-1-1680x.jpg",
+      "bytes": 182573,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/RedBeanTray.jpg?v=1720202425",
+      "path": "sources/freshfoodgeneration.com/pages/collections--redbeantray.jpg",
+      "bytes": 407097,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/RedBeanTray_1445x.jpg?v=1720202425",
+      "path": "sources/freshfoodgeneration.com/pages/collections--redbeantray-1445x.jpg",
+      "bytes": 515029,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/0Z3A1771.jpg?v=1720444901",
+      "path": "sources/freshfoodgeneration.com/pages/collections--0z3a1771.jpg",
+      "bytes": 330294,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/0Z3A1771_1445x.jpg?v=1720444901",
+      "path": "sources/freshfoodgeneration.com/pages/collections--0z3a1771-1445x.jpg",
+      "bytes": 418267,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/JerkTray1.jpg?v=1720444127",
+      "path": "sources/freshfoodgeneration.com/pages/collections--jerktray1.jpg",
+      "bytes": 321408,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/JerkTray1_1445x.jpg?v=1720444127",
+      "path": "sources/freshfoodgeneration.com/pages/collections--jerktray1-1445x.jpg",
+      "bytes": 407494,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/0Z3A1780.jpg?v=1720202499",
+      "path": "sources/freshfoodgeneration.com/pages/collections--0z3a1780.jpg",
+      "bytes": 293997,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/0Z3A1780_1445x.jpg?v=1720202499",
+      "path": "sources/freshfoodgeneration.com/pages/collections--0z3a1780-1445x.jpg",
+      "bytes": 369207,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/0Z3A1772.jpg?v=1720444537",
+      "path": "sources/freshfoodgeneration.com/pages/collections--0z3a1772.jpg",
+      "bytes": 374038,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/0Z3A1772_1445x.jpg?v=1720444537",
+      "path": "sources/freshfoodgeneration.com/pages/collections--0z3a1772-1445x.jpg",
+      "bytes": 486907,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/DSCF7807.jpg?v=1751655666",
+      "path": "sources/freshfoodgeneration.com/pages/collections--dscf7807.jpg",
+      "bytes": 1677819,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/DSCF7807_2200x.jpg?v=1751655666",
+      "path": "sources/freshfoodgeneration.com/pages/collections--dscf7807-2200x.jpg",
+      "bytes": 1259835,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/DSCF7655_a815d80c-65bd-4166-b886-697e1d5933fb.jpg?v=1752354982",
+      "path": "sources/freshfoodgeneration.com/pages/collections--dscf7655-a815d80c-65bd-4166-b886-697e1d5933fb.jpg",
+      "bytes": 1096158,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/DSCF7655_a815d80c-65bd-4166-b886-697e1d5933fb_2200x.jpg?v=1752354982",
+      "path": "sources/freshfoodgeneration.com/pages/collections--dscf7655-a815d80c-65bd-4166-b886-697e1d5933fb-2200x.jpg",
+      "bytes": 809147,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/LambKofta.jpg?v=1725475439",
+      "path": "sources/freshfoodgeneration.com/pages/collections--lambkofta.jpg",
+      "bytes": 382542,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/LambKofta_1445x.jpg?v=1725475439",
+      "path": "sources/freshfoodgeneration.com/pages/collections--lambkofta-1445x.jpg",
+      "bytes": 467351,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/DSCF7800_4c0a086e-34f0-48a8-9b9f-8d1141e8f9c5.jpg?v=1751653095",
+      "path": "sources/freshfoodgeneration.com/pages/collections--dscf7800-4c0a086e-34f0-48a8-9b9f-8d1141e8f9c5.jpg",
+      "bytes": 1964489,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/DSCF7800_4c0a086e-34f0-48a8-9b9f-8d1141e8f9c5_2890x.jpg?v=1751653095",
+      "path": "sources/freshfoodgeneration.com/pages/collections--dscf7800-4c0a086e-34f0-48a8-9b9f-8d1141e8f9c5-2890x.jpg",
+      "bytes": 1174439,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/0Z3A1809.jpg?v=1720445301",
+      "path": "sources/freshfoodgeneration.com/pages/collections--0z3a1809.jpg",
+      "bytes": 256031,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/0Z3A1809_1445x.jpg?v=1720445301",
+      "path": "sources/freshfoodgeneration.com/pages/collections--0z3a1809-1445x.jpg",
+      "bytes": 287872,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/CoconutRice1.jpg?v=1720443931",
+      "path": "sources/freshfoodgeneration.com/pages/collections--coconutrice1.jpg",
+      "bytes": 329352,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/CoconutRice1_1445x.jpg?v=1720443931",
+      "path": "sources/freshfoodgeneration.com/pages/collections--coconutrice1-1445x.jpg",
+      "bytes": 408679,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/HoneKale.jpg?v=1720444677",
+      "path": "sources/freshfoodgeneration.com/pages/collections--honekale.jpg",
+      "bytes": 336005,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/HoneKale_1445x.jpg?v=1720444677",
+      "path": "sources/freshfoodgeneration.com/pages/collections--honekale-1445x.jpg",
+      "bytes": 436030,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/0Z3A1837.jpg?v=1720443880",
+      "path": "sources/freshfoodgeneration.com/pages/collections--0z3a1837.jpg",
+      "bytes": 246731,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/0Z3A1837_1445x.jpg?v=1720443880",
+      "path": "sources/freshfoodgeneration.com/pages/collections--0z3a1837-1445x.jpg",
+      "bytes": 270418,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/DSCF7796_5139ae0c-8a5b-4bcf-b168-e3d17aea4ba1.jpg?v=1751653030",
+      "path": "sources/freshfoodgeneration.com/pages/collections--dscf7796-5139ae0c-8a5b-4bcf-b168-e3d17aea4ba1.jpg",
+      "bytes": 1802102,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/DSCF7796_5139ae0c-8a5b-4bcf-b168-e3d17aea4ba1_2200x.jpg?v=1751653030",
+      "path": "sources/freshfoodgeneration.com/pages/collections--dscf7796-5139ae0c-8a5b-4bcf-b168-e3d17aea4ba1-2200x.jpg",
+      "bytes": 1354239,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/0Z3A9391.jpg?v=1706996829",
+      "path": "sources/freshfoodgeneration.com/pages/collections--0z3a9391.jpg",
+      "bytes": 306954,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/0Z3A9391_1445x.jpg?v=1706996829",
+      "path": "sources/freshfoodgeneration.com/pages/collections--0z3a9391-1445x.jpg",
+      "bytes": 243555,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/0Z3A9361.jpg?v=1706996757",
+      "path": "sources/freshfoodgeneration.com/pages/collections--0z3a9361.jpg",
+      "bytes": 273160,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/0Z3A9361_1445x.jpg?v=1706996757",
+      "path": "sources/freshfoodgeneration.com/pages/collections--0z3a9361-1445x.jpg",
+      "bytes": 217964,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/0Z3A9389.jpg?v=1706997054",
+      "path": "sources/freshfoodgeneration.com/pages/collections--0z3a9389.jpg",
+      "bytes": 428582,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/0Z3A9389_1445x.jpg?v=1706997054",
+      "path": "sources/freshfoodgeneration.com/pages/collections--0z3a9389-1445x.jpg",
+      "bytes": 355751,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/DSCF7782_eacf3cec-b311-4c65-81d9-6feba4022cf3.jpg?v=1751656301",
+      "path": "sources/freshfoodgeneration.com/pages/collections--dscf7782-eacf3cec-b311-4c65-81d9-6feba4022cf3.jpg",
+      "bytes": 1293748,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/DSCF7782_eacf3cec-b311-4c65-81d9-6feba4022cf3_2200x.jpg?v=1751656301",
+      "path": "sources/freshfoodgeneration.com/pages/collections--dscf7782-eacf3cec-b311-4c65-81d9-6feba4022cf3-2200x.jpg",
+      "bytes": 936961,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/0Z3A1856.jpg?v=1720542444",
+      "path": "sources/freshfoodgeneration.com/pages/collections--0z3a1856.jpg",
+      "bytes": 216953,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/0Z3A1856_1445x.jpg?v=1720542444",
+      "path": "sources/freshfoodgeneration.com/pages/collections--0z3a1856-1445x.jpg",
+      "bytes": 249461,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/RedBeanBoxed.jpg?v=1720445086",
+      "path": "sources/freshfoodgeneration.com/pages/collections--redbeanboxed.jpg",
+      "bytes": 200223,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/RedBeanBoxed_1445x.jpg?v=1720445086",
+      "path": "sources/freshfoodgeneration.com/pages/collections--redbeanboxed-1445x.jpg",
+      "bytes": 228130,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/SalmonBoxed.jpg?v=1720445121",
+      "path": "sources/freshfoodgeneration.com/pages/collections--salmonboxed.jpg",
+      "bytes": 203187,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/SalmonBoxed_1445x.jpg?v=1720445121",
+      "path": "sources/freshfoodgeneration.com/pages/collections--salmonboxed-1445x.jpg",
+      "bytes": 229897,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/DSCF7776.jpg?v=1751061429",
+      "path": "sources/freshfoodgeneration.com/pages/collections--dscf7776.jpg",
+      "bytes": 1189346,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/DSCF7776_2200x.jpg?v=1751061429",
+      "path": "sources/freshfoodgeneration.com/pages/collections--dscf7776-2200x.jpg",
+      "bytes": 853459,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/DSCF7772.jpg?v=1751653548",
+      "path": "sources/freshfoodgeneration.com/pages/collections--dscf7772.jpg",
+      "bytes": 883668,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/DSCF7772_2200x.jpg?v=1751653548",
+      "path": "sources/freshfoodgeneration.com/pages/collections--dscf7772-2200x.jpg",
+      "bytes": 636035,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/0Z3A1882.jpg?v=1720444844",
+      "path": "sources/freshfoodgeneration.com/pages/collections--0z3a1882.jpg",
+      "bytes": 213438,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/0Z3A1882_1445x.jpg?v=1720444844",
+      "path": "sources/freshfoodgeneration.com/pages/collections--0z3a1882-1445x.jpg",
+      "bytes": 245324,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/DSCF7735.jpg?v=1751061429",
+      "path": "sources/freshfoodgeneration.com/pages/collections--dscf7735.jpg",
+      "bytes": 1296853,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/DSCF7735_2200x.jpg?v=1751061429",
+      "path": "sources/freshfoodgeneration.com/pages/collections--dscf7735-2200x.jpg",
+      "bytes": 947366,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/BF1A1073copy2.jpg?v=1748889841",
+      "path": "sources/freshfoodgeneration.com/pages/collections--bf1a1073copy2.jpg",
+      "bytes": 485055,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/BF1A1073copy2_1445x.jpg?v=1748889841",
+      "path": "sources/freshfoodgeneration.com/pages/collections--bf1a1073copy2-1445x.jpg",
+      "bytes": 485055,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/0Z3A0738_1733cf01-1006-465a-97cf-0973b7d0a94f.jpg?v=1749493673",
+      "path": "sources/freshfoodgeneration.com/pages/collections--0z3a0738-1733cf01-1006-465a-97cf-0973b7d0a94f.jpg",
+      "bytes": 464363,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/0Z3A0738_1733cf01-1006-465a-97cf-0973b7d0a94f_1680x.jpg?v=1749493673",
+      "path": "sources/freshfoodgeneration.com/pages/collections--0z3a0738-1733cf01-1006-465a-97cf-0973b7d0a94f-1680x.jpg",
+      "bytes": 505315,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/0Z3A1810_e8c0b1b6-e4ed-4af3-964d-0ed859f7234a.jpg?v=1746667343",
+      "path": "sources/freshfoodgeneration.com/pages/collections--0z3a1810-e8c0b1b6-e4ed-4af3-964d-0ed859f7234a.jpg",
+      "bytes": 663995,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/0Z3A1810_e8c0b1b6-e4ed-4af3-964d-0ed859f7234a_1445x.jpg?v=1746667343",
+      "path": "sources/freshfoodgeneration.com/pages/collections--0z3a1810-e8c0b1b6-e4ed-4af3-964d-0ed859f7234a-1445x.jpg",
+      "bytes": 876802,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/ChimmiChurriSteakPackage.jpg?v=1746966807",
+      "path": "sources/freshfoodgeneration.com/pages/collections--chimmichurristeakpackage.jpg",
+      "bytes": 696661,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/ChimmiChurriSteakPackage_1445x.jpg?v=1746966807",
+      "path": "sources/freshfoodgeneration.com/pages/collections--chimmichurristeakpackage-1445x.jpg",
+      "bytes": 870807,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/SalmonPackage.jpg?v=1748805685",
+      "path": "sources/freshfoodgeneration.com/pages/collections--salmonpackage.jpg",
+      "bytes": 471190,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/SalmonPackage_1445x.jpg?v=1748805685",
+      "path": "sources/freshfoodgeneration.com/pages/collections--salmonpackage-1445x.jpg",
+      "bytes": 607343,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/chipsmr2.gallery-small.jpg?v=1749490373",
+      "path": "sources/freshfoodgeneration.com/pages/collections--chipsmr2-gallery-small.jpg",
+      "bytes": 2839,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/chipsmr2.gallery-small_1445x.jpg?v=1749490373",
+      "path": "sources/freshfoodgeneration.com/pages/collections--chipsmr2-gallery-small-1445x.jpg",
+      "bytes": 2839,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/ServingTongs.jpg?v=1774394423",
+      "path": "sources/freshfoodgeneration.com/pages/collections--servingtongs.jpg",
+      "bytes": 10870,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/ServingTongs_1445x.jpg?v=1774394423",
+      "path": "sources/freshfoodgeneration.com/pages/collections--servingtongs-1445x.jpg",
+      "bytes": 10870,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/IMG_0274.jpg?v=1777316184",
+      "path": "sources/freshfoodgeneration.com/pages/collections--img-0274.jpg",
+      "bytes": 2292901,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/IMG_0274_2890x.jpg?v=1777316184",
+      "path": "sources/freshfoodgeneration.com/pages/collections--img-0274-2890x.jpg",
+      "bytes": 1222260,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/OrganicAssortedTea.jpg?v=1777360798",
+      "path": "sources/freshfoodgeneration.com/pages/collections--organicassortedtea.jpg",
+      "bytes": 1904857,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/OrganicAssortedTea_2890x.jpg?v=1777360798",
+      "path": "sources/freshfoodgeneration.com/pages/collections--organicassortedtea-2890x.jpg",
+      "bytes": 606667,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/IMG_37432.jpg?v=1777359306",
+      "path": "sources/freshfoodgeneration.com/pages/collections--img-37432.jpg",
+      "bytes": 1843517,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/IMG_37432_2890x.jpg?v=1777359306",
+      "path": "sources/freshfoodgeneration.com/pages/collections--img-37432-2890x.jpg",
+      "bytes": 540938,
+      "contentType": "image/jpeg",
+      "pagePath": "/collections",
+      "pageUrl": "https://www.freshfoodgeneration.com/collections",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/Black_and_White_Bold_Social_Media_Client_Review_Testimonial_A4_Document_7ee2c47f-0a3d-43b0-a0bc-ef48d4b4352d.png?v=1757298069",
+      "path": "sources/freshfoodgeneration.com/pages/pages-about-us--black-and-white-bold-social-media-client-review-testimonial-a4-document-7ee2c47f.png",
+      "bytes": 3492113,
+      "contentType": "image/png",
+      "pagePath": "/pages/about-us",
+      "pageUrl": "https://www.freshfoodgeneration.com/pages/about-us",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/Black_and_White_Bold_Social_Media_Client_Review_Testimonial_A4_Document_7ee2c47f-0a3d-43b0-a0bc-ef48d4b4352d_1680x.png?v=1757298069",
+      "path": "sources/freshfoodgeneration.com/pages/pages-about-us--black-and-white-bold-social-media-client-review-testimonial-a4-document-7ee2c47f.png",
+      "bytes": 2864613,
+      "contentType": "image/png",
+      "pagePath": "/pages/about-us",
+      "pageUrl": "https://www.freshfoodgeneration.com/pages/about-us",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/2_955c6b67-c507-4cf9-94e8-ceb67ba8b477.jpg?v=1674923227",
+      "path": "sources/freshfoodgeneration.com/pages/pages-about-us--2-955c6b67-c507-4cf9-94e8-ceb67ba8b477.jpg",
+      "bytes": 1140358,
+      "contentType": "image/jpeg",
+      "pagePath": "/pages/about-us",
+      "pageUrl": "https://www.freshfoodgeneration.com/pages/about-us",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/2_955c6b67-c507-4cf9-94e8-ceb67ba8b477_2890x.jpg?v=1674923227",
+      "path": "sources/freshfoodgeneration.com/pages/pages-about-us--2-955c6b67-c507-4cf9-94e8-ceb67ba8b477-2890x.jpg",
+      "bytes": 757266,
+      "contentType": "image/jpeg",
+      "pagePath": "/pages/about-us",
+      "pageUrl": "https://www.freshfoodgeneration.com/pages/about-us",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/8.jpg?v=1674923227",
+      "path": "sources/freshfoodgeneration.com/pages/pages-about-us--8.jpg",
+      "bytes": 1102145,
+      "contentType": "image/jpeg",
+      "pagePath": "/pages/about-us",
+      "pageUrl": "https://www.freshfoodgeneration.com/pages/about-us",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/8_2890x.jpg?v=1674923227",
+      "path": "sources/freshfoodgeneration.com/pages/pages-about-us--8-2890x.jpg",
+      "bytes": 766120,
+      "contentType": "image/jpeg",
+      "pagePath": "/pages/about-us",
+      "pageUrl": "https://www.freshfoodgeneration.com/pages/about-us",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/1_e8136bb4-ddd4-4f8c-9c2d-0486d66b0ec9.jpg?v=1674923934",
+      "path": "sources/freshfoodgeneration.com/pages/pages-about-us--1-e8136bb4-ddd4-4f8c-9c2d-0486d66b0ec9.jpg",
+      "bytes": 1979040,
+      "contentType": "image/jpeg",
+      "pagePath": "/pages/about-us",
+      "pageUrl": "https://www.freshfoodgeneration.com/pages/about-us",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/1_e8136bb4-ddd4-4f8c-9c2d-0486d66b0ec9_2890x.jpg?v=1674923934",
+      "path": "sources/freshfoodgeneration.com/pages/pages-about-us--1-e8136bb4-ddd4-4f8c-9c2d-0486d66b0ec9-2890x.jpg",
+      "bytes": 1083454,
+      "contentType": "image/jpeg",
+      "pagePath": "/pages/about-us",
+      "pageUrl": "https://www.freshfoodgeneration.com/pages/about-us",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/13.png?v=1675278416",
+      "path": "sources/freshfoodgeneration.com/pages/pages-about-us--13.png",
+      "bytes": 10738959,
+      "contentType": "image/png",
+      "pagePath": "/pages/about-us",
+      "pageUrl": "https://www.freshfoodgeneration.com/pages/about-us",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/13_2890x.png?v=1675278416",
+      "path": "sources/freshfoodgeneration.com/pages/pages-about-us--13-2890x.png",
+      "bytes": 7349181,
+      "contentType": "image/png",
+      "pagePath": "/pages/about-us",
+      "pageUrl": "https://www.freshfoodgeneration.com/pages/about-us",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/Untitled_design-2_fc48db56-6ca9-43d8-9961-1a616d116c99.png?v=1675278884",
+      "path": "sources/freshfoodgeneration.com/pages/pages-about-us--untitled-design-2-fc48db56-6ca9-43d8-9961-1a616d116c99.png",
+      "bytes": 7273666,
+      "contentType": "image/png",
+      "pagePath": "/pages/about-us",
+      "pageUrl": "https://www.freshfoodgeneration.com/pages/about-us",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/Untitled_design-2_fc48db56-6ca9-43d8-9961-1a616d116c99_2890x.png?v=1675278884",
+      "path": "sources/freshfoodgeneration.com/pages/pages-about-us--untitled-design-2-fc48db56-6ca9-43d8-9961-1a616d116c99-2890x.png",
+      "bytes": 5617882,
+      "contentType": "image/png",
+      "pagePath": "/pages/about-us",
+      "pageUrl": "https://www.freshfoodgeneration.com/pages/about-us",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/5.jpg?v=1674923227",
+      "path": "sources/freshfoodgeneration.com/pages/pages-about-us--5.jpg",
+      "bytes": 742556,
+      "contentType": "image/jpeg",
+      "pagePath": "/pages/about-us",
+      "pageUrl": "https://www.freshfoodgeneration.com/pages/about-us",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/5_2890x.jpg?v=1674923227",
+      "path": "sources/freshfoodgeneration.com/pages/pages-about-us--5-2890x.jpg",
+      "bytes": 510926,
+      "contentType": "image/jpeg",
+      "pagePath": "/pages/about-us",
+      "pageUrl": "https://www.freshfoodgeneration.com/pages/about-us",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/10.jpg?v=1674923227",
+      "path": "sources/freshfoodgeneration.com/pages/pages-about-us--10.jpg",
+      "bytes": 1136617,
+      "contentType": "image/jpeg",
+      "pagePath": "/pages/about-us",
+      "pageUrl": "https://www.freshfoodgeneration.com/pages/about-us",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/10_2890x.jpg?v=1674923227",
+      "path": "sources/freshfoodgeneration.com/pages/pages-about-us--10-2890x.jpg",
+      "bytes": 653243,
+      "contentType": "image/jpeg",
+      "pagePath": "/pages/about-us",
+      "pageUrl": "https://www.freshfoodgeneration.com/pages/about-us",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/12.png?v=1675278114",
+      "path": "sources/freshfoodgeneration.com/pages/pages-about-us--12.png",
+      "bytes": 9161105,
+      "contentType": "image/png",
+      "pagePath": "/pages/about-us",
+      "pageUrl": "https://www.freshfoodgeneration.com/pages/about-us",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/12_2890x.png?v=1675278114",
+      "path": "sources/freshfoodgeneration.com/pages/pages-about-us--12-2890x.png",
+      "bytes": 6890824,
+      "contentType": "image/png",
+      "pagePath": "/pages/about-us",
+      "pageUrl": "https://www.freshfoodgeneration.com/pages/about-us",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/9.jpg?v=1674923227",
+      "path": "sources/freshfoodgeneration.com/pages/pages-about-us--9.jpg",
+      "bytes": 1245045,
+      "contentType": "image/jpeg",
+      "pagePath": "/pages/about-us",
+      "pageUrl": "https://www.freshfoodgeneration.com/pages/about-us",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/9_2890x.jpg?v=1674923227",
+      "path": "sources/freshfoodgeneration.com/pages/pages-about-us--9-2890x.jpg",
+      "bytes": 809935,
+      "contentType": "image/jpeg",
+      "pagePath": "/pages/about-us",
+      "pageUrl": "https://www.freshfoodgeneration.com/pages/about-us",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/11.jpg?v=1674923227",
+      "path": "sources/freshfoodgeneration.com/pages/pages-about-us--11.jpg",
+      "bytes": 1162260,
+      "contentType": "image/jpeg",
+      "pagePath": "/pages/about-us",
+      "pageUrl": "https://www.freshfoodgeneration.com/pages/about-us",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/11_2890x.jpg?v=1674923227",
+      "path": "sources/freshfoodgeneration.com/pages/pages-about-us--11-2890x.jpg",
+      "bytes": 699012,
+      "contentType": "image/jpeg",
+      "pagePath": "/pages/about-us",
+      "pageUrl": "https://www.freshfoodgeneration.com/pages/about-us",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/download_1.png?v=1673992303&amp;width=2000",
+      "path": "sources/freshfoodgeneration.com/pages/pages-about-us--download-1.png",
+      "bytes": 5304,
+      "contentType": "image/png",
+      "pagePath": "/pages/about-us",
+      "pageUrl": "https://www.freshfoodgeneration.com/pages/about-us",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/morgan-stanley-logo.jpg?v=1673993633&amp;width=2000",
+      "path": "sources/freshfoodgeneration.com/pages/pages-about-us--morgan-stanley-logo.jpg",
+      "bytes": 3320,
+      "contentType": "image/jpeg",
+      "pagePath": "/pages/about-us",
+      "pageUrl": "https://www.freshfoodgeneration.com/pages/about-us",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/download_1_96172c8b-d8b9-4dc9-b898-9c4bcf1db0a8.png?v=1673993050&amp;width=2000",
+      "path": "sources/freshfoodgeneration.com/pages/pages-about-us--download-1-96172c8b-d8b9-4dc9-b898-9c4bcf1db0a8.png",
+      "bytes": 5108,
+      "contentType": "image/png",
+      "pagePath": "/pages/about-us",
+      "pageUrl": "https://www.freshfoodgeneration.com/pages/about-us",
+      "kind": "page-asset"
+    },
+    {
+      "url": "https://www.freshfoodgeneration.com/cdn/shop/files/Unknown.png?v=1673993543&amp;width=2000",
+      "path": "sources/freshfoodgeneration.com/pages/pages-about-us--unknown.png",
+      "bytes": 6654,
+      "contentType": "image/png",
+      "pagePath": "/pages/about-us",
+      "pageUrl": "https://www.freshfoodgeneration.com/pages/about-us",
+      "kind": "page-asset"
+    }
+  ]
+}
